@@ -2,7 +2,7 @@
 
 A production-grade, server-authoritative real-time multiplayer card game built with **Spring Boot (Java)** and **React (TypeScript + Vite)**.
 
-## 🏗️ Project Architecture
+## Project Architecture
 
 * **Server-Authoritative Game Engine**: The backend validates all actions (players can only play cards they actually possess in their hand, turns are strictly enforced).
 * **Low-Latency Transport**: Bidirectional messaging using **STOMP WebSockets**.
@@ -10,7 +10,7 @@ A production-grade, server-authoritative real-time multiplayer card game built w
 
 ---
 
-## 🚀 How to Run the Project
+##  How to Run the Project
 
 ### 1. Start the Backend Server (Spring Boot)
 Open a terminal in the project root directory and run:
@@ -31,7 +31,7 @@ Open your browser and navigate to `http://localhost:5173`.
 
 ---
 
-## 🎮 How to Play Bluff (Cheat)
+## How to Play Bluff 
 
 1. **Onboard**: Enter a nickname on the landing page (which displays a custom ASCII art banner).
 2. **Setup**:
@@ -42,7 +42,7 @@ Open your browser and navigate to `http://localhost:5173`.
    * When at least 2 players have joined, the host clicks **Start Match**. All 52 cards are distributed.
    * On your turn, you must select **1-4 cards** from your hand and play them, claiming they match the required card rank (shown at the top of the screen). 
    * **The Catch**: You can play *any* card you want, even if it doesn't match the rank! (This is the **Bluff**).
-   * After you play, any other player can click **🚨 CALL BLUFF!** before the next turn begins.
+   * After you play, any other player can click ** CALL BLUFF!** before the next turn begins.
      * If they challenge you and you were **lying**, you must take the *entire* discard pile into your hand.
      * If you were **telling the truth**, the challenger takes the *entire* discard pile.
    * If no one calls your bluff, the turn moves to the next player, and the target rank increments (Aces ➔ Twos ➔ Threes ➔ ... ➔ Kings ➔ Aces).
